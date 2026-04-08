@@ -1,0 +1,9 @@
+# Binaries
+euler6
+bench
+test_quick
+
+# Temp files
+*.o
+*.log
+test_out.txt
